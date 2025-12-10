@@ -1,0 +1,71 @@
+2025-12-09 19:39:24 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:39:26 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 19:39:26 INFO TalentoTech: Test de login completado
+2025-12-09 19:39:29 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:39:31 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 19:40:01 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:40:02 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 19:40:02 INFO TalentoTech: Test de login completado
+2025-12-09 19:40:06 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:40:07 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 19:40:48 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 19:40:50 INFO TalentoTech: Status code: 401
+2025-12-09 19:45:53 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:45:54 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 19:45:54 INFO TalentoTech: Test de login completado
+2025-12-09 19:45:58 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:45:59 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 19:46:41 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 19:46:42 INFO TalentoTech: Status code: 401
+2025-12-09 19:54:56 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:54:57 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 19:54:57 INFO TalentoTech: Test de login completado
+2025-12-09 19:55:01 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 19:55:02 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 19:55:45 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 19:55:46 INFO TalentoTech: Status code: 401
+2025-12-09 20:08:58 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 20:08:59 INFO TalentoTech: Status code: 401
+2025-12-09 20:16:48 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 20:16:49 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 20:16:49 INFO TalentoTech: Test de login completado
+2025-12-09 20:16:53 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 20:16:54 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 20:18:20 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 20:18:21 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 20:18:21 INFO TalentoTech: Test de login completado
+2025-12-09 20:18:23 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 20:18:24 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 20:28:39 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 20:28:40 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 20:28:40 INFO TalentoTech: Test de login completado
+2025-12-09 20:28:44 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 20:28:45 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 20:29:27 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 20:29:28 INFO TalentoTech: Status code: 401
+2025-12-09 20:45:02 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users?page=2 
+2025-12-09 20:45:03 INFO TalentoTech: Status code: 401
+2025-12-09 21:03:07 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 21:03:08 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 21:03:08 INFO TalentoTech: Test de login completado
+2025-12-09 21:03:12 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 21:03:13 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 21:03:56 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 21:03:57 INFO TalentoTech: Status code: 200
+2025-12-09 21:03:57 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-09 21:07:36 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 21:07:37 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 21:07:37 INFO TalentoTech: Test de login completado
+2025-12-09 21:07:43 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 21:07:45 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 21:08:29 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 21:08:30 INFO TalentoTech: Status code: 200
+2025-12-09 21:08:30 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-09 21:09:16 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 21:09:18 INFO TalentoTech: Verificando redireccionamiento dentro de la pagina
+2025-12-09 21:09:18 INFO TalentoTech: Test de login completado
+2025-12-09 21:09:21 INFO TalentoTech: Completando con los datos de usuario
+2025-12-09 21:09:23 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-09 21:10:09 INFO TalentoTech: Realizando la solitud GET a https://reqres.in/api/users 
+2025-12-09 21:10:10 INFO TalentoTech: Status code: 200
+2025-12-09 21:10:10 INFO TalentoTech: Validando el id dentro del usuario
